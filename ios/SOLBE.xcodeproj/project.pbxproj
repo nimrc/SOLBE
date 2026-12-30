@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		346CBC463DD227A52274BBDA /* SOLBEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE109005CF4903F792BDEEC3 /* SOLBEApp.swift */; };
+		84EAFFAB84DB757F4706B431 /* MCPController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD8056E3DF87611677228BCF /* MCPController.swift */; };
+		2359AA419006791E819ADD59 /* MCPTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = C844CCD6886C4A6028730BF1 /* MCPTools.swift */; };
 		C156A6AAD0C6988F40C25632 /* DepthModelAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6800EB054F85318C5FA3D7CE /* DepthModelAvailability.swift */; };
 		0D955D3269866B729EF12D40 /* EditorIOAndErrors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DE07427A04ADF6C3451CC1B /* EditorIOAndErrors.swift */; };
 		FE572A32A85A60FA124E8256 /* EditorPreferenceKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DB087DB2A39D0B90A7F6C5F /* EditorPreferenceKeys.swift */; };
@@ -53,6 +55,7 @@
 		3377A61CA258AA6A9A5148EF /* AboutSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4483CB686D7D11C84C0BAD53 /* AboutSheetView.swift */; };
 		2E5E0901D277D2D78263A221 /* BenchmarkSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13D7235C097E1EB5FA7EB24 /* BenchmarkSheetView.swift */; };
 		98F0F608011D207334480E55 /* ExportSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1AFB95CC103C1704AE66C5 /* ExportSheetView.swift */; };
+		E0FBC9A0B46C201AE6BDA576 /* MCPSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6E9EF803F2DE04D58080010 /* MCPSheetView.swift */; };
 		33AA1DA329D64B952946377F /* PhotoInfoSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BB6935E5480E487355E2C9D /* PhotoInfoSheetView.swift */; };
 		265DC056E7CF8A4BC00A1384 /* EffectsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14A87E58B96636442CD6FE11 /* EffectsTabView.swift */; };
 		FA2244284D72EFA51EF7C050 /* FilmTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2919A08069A53BA77E22605C /* FilmTabView.swift */; };
@@ -68,11 +71,14 @@
 		6777D9201754B737DA7F1B8F /* SPEKTRAFILM_LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5B93ED4584F025B19DB2D6EA /* SPEKTRAFILM_LICENSE.txt */; };
 		5788BF171B92994155776E6A /* SpektrafilmCore in Frameworks */ = {isa = PBXBuildFile; productRef = CDFD3650DDD85AE9E879B424 /* SpektrafilmCore */; };
 		2209937D10959DBCCF58723B /* OpticalBokehKit in Frameworks */ = {isa = PBXBuildFile; productRef = 31AFD3299BEFF7AC874AE111 /* OpticalBokehKit */; };
+		6C30265FE91967934FD501A7 /* LANMCPServer in Frameworks */ = {isa = PBXBuildFile; productRef = 480D69B81860CA90391369C5 /* LANMCPServer */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		6D813076C6FCB05EF12C6EF7 /* SOLBE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SOLBE.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DE109005CF4903F792BDEEC3 /* SOLBEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOLBEApp.swift; sourceTree = "<group>"; };
+		FD8056E3DF87611677228BCF /* MCPController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPController.swift; sourceTree = "<group>"; };
+		C844CCD6886C4A6028730BF1 /* MCPTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPTools.swift; sourceTree = "<group>"; };
 		6800EB054F85318C5FA3D7CE /* DepthModelAvailability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthModelAvailability.swift; sourceTree = "<group>"; };
 		0DE07427A04ADF6C3451CC1B /* EditorIOAndErrors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorIOAndErrors.swift; sourceTree = "<group>"; };
 		8DB087DB2A39D0B90A7F6C5F /* EditorPreferenceKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorPreferenceKeys.swift; sourceTree = "<group>"; };
@@ -118,6 +124,7 @@
 		4483CB686D7D11C84C0BAD53 /* AboutSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutSheetView.swift; sourceTree = "<group>"; };
 		E13D7235C097E1EB5FA7EB24 /* BenchmarkSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BenchmarkSheetView.swift; sourceTree = "<group>"; };
 		DA1AFB95CC103C1704AE66C5 /* ExportSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportSheetView.swift; sourceTree = "<group>"; };
+		A6E9EF803F2DE04D58080010 /* MCPSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPSheetView.swift; sourceTree = "<group>"; };
 		7BB6935E5480E487355E2C9D /* PhotoInfoSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoInfoSheetView.swift; sourceTree = "<group>"; };
 		14A87E58B96636442CD6FE11 /* EffectsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectsTabView.swift; sourceTree = "<group>"; };
 		2919A08069A53BA77E22605C /* FilmTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmTabView.swift; sourceTree = "<group>"; };
@@ -141,6 +148,7 @@
 			files = (
 				5788BF171B92994155776E6A /* SpektrafilmCore in Frameworks */,
 				2209937D10959DBCCF58723B /* OpticalBokehKit in Frameworks */,
+				6C30265FE91967934FD501A7 /* LANMCPServer in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,6 +178,7 @@
 		80AFDEF1F7BA05DA30F5AB16 /* SOLBEApp */ = {
 			isa = PBXGroup;
 			children = (
+				D8D73EA0CC66FFDA00E482B6 /* MCP */,
 				F54F6481D4E7AFF3BDB56164 /* Models */,
 				CF148AFE6A6182361DCCDD07 /* Resources */,
 				165A0982A98C5B2D11EC8C0F /* Services */,
@@ -179,6 +188,15 @@
 				DE109005CF4903F792BDEEC3 /* SOLBEApp.swift */,
 			);
 			path = SOLBEApp;
+			sourceTree = "<group>";
+		};
+		D8D73EA0CC66FFDA00E482B6 /* MCP */ = {
+			isa = PBXGroup;
+			children = (
+				FD8056E3DF87611677228BCF /* MCPController.swift */,
+				C844CCD6886C4A6028730BF1 /* MCPTools.swift */,
+			);
+			path = MCP;
 			sourceTree = "<group>";
 		};
 		F54F6481D4E7AFF3BDB56164 /* Models */ = {
@@ -293,6 +311,7 @@
 				4483CB686D7D11C84C0BAD53 /* AboutSheetView.swift */,
 				E13D7235C097E1EB5FA7EB24 /* BenchmarkSheetView.swift */,
 				DA1AFB95CC103C1704AE66C5 /* ExportSheetView.swift */,
+				A6E9EF803F2DE04D58080010 /* MCPSheetView.swift */,
 				7BB6935E5480E487355E2C9D /* PhotoInfoSheetView.swift */,
 			);
 			path = Sheets;
@@ -337,6 +356,7 @@
 			packageProductDependencies = (
 				CDFD3650DDD85AE9E879B424 /* SpektrafilmCore */,
 				31AFD3299BEFF7AC874AE111 /* OpticalBokehKit */,
+				480D69B81860CA90391369C5 /* LANMCPServer */,
 			);
 			productName = SOLBE;
 			productReference = 6D813076C6FCB05EF12C6EF7 /* SOLBE.app */;
@@ -370,6 +390,7 @@
 			packageReferences = (
 				FAECC373B386D81D53FC384B /* XCLocalSwiftPackageReference "Packages/SpektrafilmCore" */,
 				54D212F2FED8A6CAA97D9E91 /* XCLocalSwiftPackageReference "../OpticalBokehKit" */,
+				DD045D2DF1B41E2A2999DD15 /* XCLocalSwiftPackageReference "Packages/LANMCPServer" */,
 			);
 			productRefGroup = AE7805B56D1DCAFAA071416F /* Products */;
 			projectDirPath = "";
@@ -403,6 +424,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				346CBC463DD227A52274BBDA /* SOLBEApp.swift in Sources */,
+				84EAFFAB84DB757F4706B431 /* MCPController.swift in Sources */,
+				2359AA419006791E819ADD59 /* MCPTools.swift in Sources */,
 				C156A6AAD0C6988F40C25632 /* DepthModelAvailability.swift in Sources */,
 				0D955D3269866B729EF12D40 /* EditorIOAndErrors.swift in Sources */,
 				FE572A32A85A60FA124E8256 /* EditorPreferenceKeys.swift in Sources */,
@@ -448,6 +471,7 @@
 				3377A61CA258AA6A9A5148EF /* AboutSheetView.swift in Sources */,
 				2E5E0901D277D2D78263A221 /* BenchmarkSheetView.swift in Sources */,
 				98F0F608011D207334480E55 /* ExportSheetView.swift in Sources */,
+				E0FBC9A0B46C201AE6BDA576 /* MCPSheetView.swift in Sources */,
 				33AA1DA329D64B952946377F /* PhotoInfoSheetView.swift in Sources */,
 				265DC056E7CF8A4BC00A1384 /* EffectsTabView.swift in Sources */,
 				FA2244284D72EFA51EF7C050 /* FilmTabView.swift in Sources */,
@@ -589,6 +613,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../OpticalBokehKit;
 		};
+		DD045D2DF1B41E2A2999DD15 /* XCLocalSwiftPackageReference "Packages/LANMCPServer" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LANMCPServer;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -599,6 +627,10 @@
 		31AFD3299BEFF7AC874AE111 /* OpticalBokehKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = OpticalBokehKit;
+		};
+		480D69B81860CA90391369C5 /* LANMCPServer */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LANMCPServer;
 		};
 /* End XCSwiftPackageProductDependency section */
 

@@ -4,6 +4,7 @@ import UniformTypeIdentifiers
 
 struct DarkroomRootView: View {
     @Bindable var viewModel: EditorViewModel
+    let mcp: MCPController
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @Environment(\.verticalSizeClass) private var verticalSizeClass
     @Environment(\.scenePhase) private var scenePhase
@@ -20,6 +21,7 @@ struct DarkroomRootView: View {
     @State private var showPhotoInfoSheet = false
     @State private var showAbout = false
     @State private var showBenchmarkSheet = false
+    @State private var showMCP = false
     @State private var lensStudioSession: LensStudioSession?
     @State private var isFullscreenPreview = false
     @State private var previewFraction: CGFloat = 0.49
@@ -87,6 +89,7 @@ struct DarkroomRootView: View {
         }
         .onChange(of: scenePhase, initial: true) { _, newPhase in
             viewModel.scenePhaseChanged(newPhase)
+            mcp.scenePhaseChanged(newPhase)
         }
         .sheet(isPresented: $showExportSheet) {
             ExportSheetView(viewModel: viewModel)
@@ -95,6 +98,7 @@ struct DarkroomRootView: View {
             PhotoInfoSheetView(viewModel: viewModel)
         }
         .sheet(isPresented: $showAbout) { AboutSheetView() }
+        .sheet(isPresented: $showMCP) { MCPSheetView(controller: mcp) }
         .sheet(isPresented: $showBenchmarkSheet) {
             BenchmarkSheetView(viewModel: viewModel)
         }
@@ -202,6 +206,15 @@ struct DarkroomRootView: View {
                     showBenchmarkSheet = true
                 } label: {
                     Label("Benchmark", systemImage: "gauge.with.dots.needle.67percent")
+                }
+                Button {
+                    showMCP = true
+                } label: {
+                    Label {
+                        Text(verbatim: "MCP")
+                    } icon: {
+                        Image(systemName: "network")
+                    }
                 }
                 Button {
                     showAbout = true

@@ -75,17 +75,35 @@ Sideloading notes:
 - With SideStore 0.7.0 and a free Apple ID, the Increased Memory Limit entitlement can get dropped, capping memory at around 3.3 GB and causing export crashes. Installing the same IPA with iloader fixed this in testing ([SideStore #1616](https://github.com/SideStore/SideStore/issues/1616)).
 - In LiveContainer, enable "Fix File Picker" in SOLBE's app-specific settings before importing files. The memory limit follows how LiveContainer itself is signed, not SOLBE's entitlement.
 
+## MCP
+
+SOLBE can run an MCP server so an agent on the same network can import a photo, change film and settings, look at previews and export.
+
+1. Open **Import → MCP** and turn it on.
+2. Tap **Copy** and run the command on your computer. For other clients, use the address and send the token as `Authorization: Bearer <token>`.
+
+The server listens on port 8765 only while SOLBE is in the foreground, and keeps the screen on. Traffic is plain HTTP, so use it on networks you trust. Lens blur is not available over MCP.
+
+| Tool | |
+|---|---|
+| `get_state`, `list_stocks`, `get_preview` | Read the settings, stocks and preview |
+| `import_photo` | Open a recent photo from the library |
+| `request_upload` | Get a one-time URL for sending a local file with `curl -T` |
+| `adjust`, `reset` | Change settings and return the new preview |
+| `export_photo` | Save to Photos, or return a download URL |
+
 ## Build
 
-Requires a Mac with Xcode 27+ (iOS 27 SDK), Metal Toolchain, Python 3.10+, and an iPhone running iOS 26+. The Swift packages and film tables are included in this repo, so building the app does not require the Python film engine or any model downloads.
+Requires a Mac with Xcode 27+ (iOS 27 SDK), Metal Toolchain, Python 3.10+, and an iPhone running iOS 26+. The film engine, lens renderer and film tables are included in this repo, and Xcode fetches the MCP server's packages, so building the app does not require the Python film engine or any model downloads.
 
 - The app starts in `ios/SOLBEApp/SOLBEApp.swift`.
 - `ios/Packages/SpektrafilmCore` is a Swift port of spektrafilm for film development.
 - `OpticalBokehKit` renders lens bokeh.
+- `ios/Packages/LANMCPServer` serves MCP over HTTP; the tools are in `ios/SOLBEApp/MCP`.
 - `depth_generator/optical_sim` contains lens data and conversion scripts.
 
 1. From the repo root, run `xcodebuild -downloadComponent MetalToolchain` if Metal Toolchain is not installed yet.
-2. Set a unique `PRODUCT_BUNDLE_IDENTIFIER` in `ios/Scripts/generate_xcodeproj.py`, run `python3 ios/Scripts/generate_xcodeproj.py`, and open `ios/SOLBE.xcodeproj`.
+2. Run `SOLBE_BUNDLE_ID=<your.unique.id> python3 ios/Scripts/generate_xcodeproj.py` and open `ios/SOLBE.xcodeproj`.
 3. Under Signing & Capabilities for the SOLBE target, pick your development team, use a provisioning profile that includes Increased Memory Limit, and run on your iPhone.
 4. To build an arm64 Release IPA, run `bash ios/Scripts/build_ipa.sh`. This regenerates the project, overwrites `ios/build`, and outputs an ad hoc signed `ios/build/SOLBE.ipa`. Re-sign it with your own certificate and profile before installing.
 

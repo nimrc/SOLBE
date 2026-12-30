@@ -27,6 +27,18 @@ SOLBE's `convert_lama_fp16.py` converts the package to FP16 with 63 tensors reta
 
 [Apple Depth Pro 2](https://github.com/apple-aiml-research/ml-depth-pro-2) weights and converted derivatives are restricted to non-commercial research under the [Apple Machine Learning Research Model license](https://github.com/apple-aiml-research/ml-depth-pro-2/blob/main/LICENSE_MODEL). Only conversion tools are included. Apple's source code has its own separate license.
 
+## MCP server
+
+The MCP server uses [swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) (Apache 2.0 and MIT), [FlyingFox by Simon Whitty](https://github.com/swhitty/FlyingFox) (MIT), [Yams](https://github.com/jpsim/Yams) (MIT), and Apple's [swift-log](https://github.com/apple/swift-log), [swift-system](https://github.com/apple/swift-system) and [swift-crypto](https://github.com/apple/swift-crypto) ([Apache 2.0](APACHE-2.0.txt)).
+
+Copyright (c) 2022 Simon Whitty (FlyingFox); Copyright (c) 2016 JP Simard (Yams); Copyright (c) Model Context Protocol contributors (swift-sdk)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 ## Colour license
 
 Copyright 2013 Colour Developers

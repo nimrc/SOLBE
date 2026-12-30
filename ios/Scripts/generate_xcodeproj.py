@@ -12,6 +12,7 @@ APP_DIR = IOS_DIR / "SOLBEApp"
 LOCAL_PACKAGES: list[tuple[str, str]] = [
     ("Packages/SpektrafilmCore", "SpektrafilmCore"),
     ("../OpticalBokehKit", "OpticalBokehKit"),
+    ("Packages/LANMCPServer", "LANMCPServer"),
 ]
 OPAQUE_RESOURCE_FOLDERS = {"LensPacks", "CoreMLModels"}
 XCODEPROJ_DIR = IOS_DIR / "SOLBE.xcodeproj"
@@ -488,7 +489,7 @@ def generate_pbxproj() -> str:
         "IPHONEOS_DEPLOYMENT_TARGET": "26.0",
         "LD_RUNPATH_SEARCH_PATHS": ["$(inherited)", "@executable_path/Frameworks"],
         "MARKETING_VERSION": "1.0.0",
-        "PRODUCT_BUNDLE_IDENTIFIER": "io.github.shibten.solbe",
+        "PRODUCT_BUNDLE_IDENTIFIER": os.environ.get("SOLBE_BUNDLE_ID", "io.github.shibten.solbe"),
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SUPPORTED_PLATFORMS": "iphoneos iphonesimulator",
         "SWIFT_EMIT_LOC_STRINGS": "YES",
